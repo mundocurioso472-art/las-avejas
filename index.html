@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abejas: Pequeñas, pero indispensables</title>
+  <meta name="description" content="Página educativa sobre la importancia de las abejas, su papel en la polinización y cómo podemos ayudarlas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fffef7;
+      --text:#1e1e1e;
+      --brand:#f6c500;
+      --brand-dark:#e0b100;
+      --card:#ffffff;
+      --muted:#5c5c5c;
+      --ring: rgba(246,197,0,.4);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%}
+    body{
+      font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial,Segoe UI Emoji,Segoe UI Symbol;
+      color:var(--text);
+      background:linear-gradient(180deg,#fffef7 0%, #fff9d6 100%);
+      line-height:1.6;
+    }
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter:saturate(1.2) blur(6px);
+      background:rgba(255,255,255,.7);
+      border-bottom:1px solid #f1e6a8;
+    }
+    .wrap{max-width:1000px;margin:0 auto;padding:18px 20px}
+    .brand{
+      display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.2rem;
+    }
+    .logo{
+      width:36px;height:36px;display:grid;place-items:center;border-radius:10px;
+      background:var(--brand); box-shadow:0 6px 18px var(--ring); font-weight:700;
+    }
+    .hero{
+      display:grid;gap:24px;align-items:center;
+      grid-template-columns: 1.1fr .9fr;
+      padding:28px 20px 10px;
+    }
+    @media (max-width:900px){ .hero{grid-template-columns:1fr;padding-top:10px} }
+    h1{font-size:clamp(1.8rem,2.8vw,2.6rem);line-height:1.15;margin:0 0 8px}
+    .lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:var(--brand);color:#1e1e1e;
+      padding:10px 16px;border-radius:12px;font-weight:600;text-decoration:none;
+      box-shadow:0 8px 20px var(--ring); transition:transform .15s ease, background .2s ease;
+    }
+    .cta:hover{transform:translateY(-2px);background:var(--brand-dark)}
+    figure{
+      margin:0; border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 10px 30px rgba(0,0,0,.08);
+      border:1px solid #f3e6a0;
+    }
+    figure img{display:block;width:100%;height:auto}
+    figure figcaption{padding:10px 14px;font-size:.9rem;color:#6b6b6b;background:#fffef9}
+    .grid{
+      display:grid;gap:18px;grid-template-columns:repeat(3,1fr); margin-top:24px;
+    }
+    @media (max-width:900px){ .grid{grid-template-columns:1fr} }
+    .card{
+      background:var(--card); border:1px solid #f1e6a8; border-radius:16px; padding:18px;
+      box-shadow:0 10px 26px rgba(0,0,0,.06);
+    }
+    .kpi{font-size:1.6rem;font-weight:700}
+    .badge{display:inline-block;background:#fff3b3;border:1px solid #f0da6a;color:#5c4a00;padding:2px 10px;border-radius:999px;font-size:.8rem;margin-bottom:8px}
+    h2{margin:14px 0 8px;font-size:1.3rem}
+    ul{margin:8px 0 0 1.1rem}
+    footer{
+      margin-top:28px;border-top:1px solid #f1e6a8;background:#fffef7;
+    }
+    .small{font-size:.9rem;color:#6a6a6a}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <div class="logo">🐝</div>
+      Abejas: Pequeñas, pero indispensables
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Sin abejas, el mundo tendría menos flores, menos frutas… y menos vida.</h1>
+        <p class="lead">
+          Las abejas son polinizadoras esenciales: ayudan a que muchas plantas se reproduzcan
+          y a que tengamos alimentos como frutas, verduras y semillas. Protegerlas también
+          protege nuestra seguridad alimentaria y la salud de los ecosistemas.
+        </p>
+        <a href="#como-ayudar" class="cta">Cómo podemos ayudarlas</a>
+      </div>
+
+      <!-- 1 sola imagen, libre y con atribución en el pie -->
+      <figure>
+        <img
+          src="img/avejas.jpg"
+          alt="Abeja recolectando polen sobre una flor amarilla">
+        <figcaption>
+          Abeja recolectando polen. Foto: <a href="https://commons.wikimedia.org/wiki/File:Bee_collecting_pollen_2004-08-14.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="grid" aria-label="Datos clave">
+      <article class="card">
+        <span class="badge">Polinización</span>
+        <h2>¿Por qué son importantes?</h2>
+        <p>
+          Aproximadamente un tercio de los alimentos que consumimos depende, en alguna medida,
+          de la polinización. Las abejas transfieren polen entre flores, permitiendo que se formen
+          frutos y semillas.
+        </p>
+      </article>
+
+      <article class="card">
+        <span class="badge">Ecosistemas</span>
+        <h2>Equilibrio ambiental</h2>
+        <p>
+          Mantienen la diversidad de plantas silvestres. Sin ellas, disminuirían muchas especies
+          de flores y los animales que dependen de esas plantas también se verían afectados.
+        </p>
+      </article>
+
+      <article class="card">
+        <span class="badge">Economía</span>
+        <h2>Alimentos y empleo</h2>
+        <p>
+          La polinización contribuye a cultivos como café, almendras, manzanas o melones.
+          Esto apoya economías locales y cadenas productivas completas.
+        </p>
+      </article>
+    </section>
+
+    <section id="como-ayudar" class="grid" style="margin-top:20px" aria-label="Cómo ayudar">
+      <article class="card">
+        <h2>Planta flores amigas de las abejas</h2>
+        <ul>
+          <li>Elige flores variadas y nativas de tu región.</li>
+          <li>Escalona floraciones (primavera a otoño) para alimento constante.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Cuida el agua y evita pesticidas</h2>
+        <ul>
+          <li>Deja un platito con agua y piedritas para que puedan beber.</li>
+          <li>Usa control biológico y evita químicos durante floración.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Apoya a apicultores locales</h2>
+        <ul>
+          <li>Compra miel pura y productos de la colmena de productores responsables.</li>
+          <li>Difunde información y participa en iniciativas de conservación.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap small">
+      © <span id="year"></span> Proyecto educativo sobre abejas · Hecho con 💛 para la naturaleza.
+    </div>
+  </footer>
+
+  <script>
+    // Año automático
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
